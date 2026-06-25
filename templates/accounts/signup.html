@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="row justify-content-center align-items-center" style="min-height: 80vh;">
+
+    <div class="col-md-4">
+
+        <div class="card shadow-lg border-0">
+
+            <div class="card-header bg-success text-white text-center">
+                <h4 class="mb-0">Create Account</h4>
+                <small>Join IMS System</small>
+            </div>
+
+            <div class="card-body p-4">
+
+                <form method="POST">
+                    {% csrf_token %}
+
+                    <div class="mb-3">
+                        <label class="form-label">Username</label>
+                        <input type="text" name="username" class="form-control" placeholder="Choose username">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" name="email" class="form-control" placeholder="Enter email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" name="password" class="form-control" placeholder="Create password">
+                    </div>
+
+                    <button class="btn btn-success w-100 py-2">Signup</button>
+                </form>
+
+            </div>
+
+            <div class="card-footer text-center bg-light">
+                <small>
+                    Already have account?
+                    <a href="/login/" class="text-decoration-none">Login</a>
+                </small>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
